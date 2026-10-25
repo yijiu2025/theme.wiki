@@ -11,9 +11,9 @@
 | 情况 | 去处 |
 | --- | --- |
 | 疑似缺陷，有可复现代码 | [Issue · 缺陷报告](https://github.com/yijiu2025/theme/issues/new?template=bug_report.yml) |
-| 功能建议 / 新能力想法 | 先开 [Discussion · 想法](https://github.com/yijiu2025/theme/discussions/categories/想法)，讨论清楚再转 issue |
+| 功能建议 / 新能力想法 | 先开 [Discussion · Ideas](https://github.com/yijiu2025/theme/discussions/categories/ideas)，讨论清楚再转 issue |
 | 使用方法提问 | [Discussion · Q&A](https://github.com/yijiu2025/theme/discussions/categories/q-a) |
-| 版本公告 / 变更通报 | 维护者发 [Discussion · 公告](https://github.com/yijiu2025/theme/discussions/categories/公告) |
+| 版本公告 / 变更通报 | 维护者发 [Discussion · Announcements](https://github.com/yijiu2025/theme/discussions/categories/announcements) |
 | 安全漏洞 | **勿开公开 issue / 讨论**：[私密报告](https://github.com/yijiu2025/theme/security/advisories/new) |
 | 下游应用的具体表现 | 对应应用仓（如 [CoreFlow](https://github.com/yijiu2025/CoreFlow/issues)） |
 
@@ -39,27 +39,15 @@
 - Discussion Q&A 被采纳的答案点「Mark as answer」，沉淀成可检索知识库；
 - 一切互动遵守行为准则：对事不对人，新人提问友好，杠精和营销零容忍。
 
-## 讨论区分类
+## 讨论区分类（保持 GitHub 默认英文名）
 
-| 分类 | 用途 |
+分类保持启用时的英文默认——**创建/改名没有 API**（GraphQL introspection 核实），规范链接统一用英文 slug，避免改名漂移：
+
+| 分类（slug） | 用途 |
 | --- | --- |
-| 📣 公告 | 维护者发布版本通报 / 重要变更（只读或限维护者发） |
-| 💬 一般 | 不确定归哪的先放这，维护者分流 |
-| 💡 Q&A | 使用提问；采纳答案设为 Answer |
-| 🎨 想法 | 功能提案；达成共识转 issue |
-| 🚀 展示 | 用 skinsuite 做的东西晒一晒 |
-
-### 维护者一次性设置（分类改名）
-
-GitHub 未开放分类的创建 API，分类名只能在网页改（Settings → Discussions，两分钟）。启用时的英文默认分类按下表改名：
-
-| 默认（英文） | 改成 | 说明 |
-| --- | --- | --- |
-| Announcements | 📣 公告 | |
-| General | 💬 一般 | |
-| Ideas | 🎨 想法 | |
-| Q&A | 💡 Q&A | 名字不变，加 emoji 即可 |
-| Show and tell | 🚀 展示 | |
-| Polls | 删除或留用 | 投票用不上可删 |
-
-改名后 [CONTRIBUTING.md](https://github.com/yijiu2025/theme/blob/main/CONTRIBUTING.md) 与本页的分类链接即生效。
+| 📣 Announcements（`announcements`） | 维护者发布版本通报 / 重要变更 |
+| 💬 General（`general`） | 不确定归哪的先放这，维护者分流 |
+| 💡 Ideas（`ideas`） | 功能提案；达成共识转 issue |
+| 🙏 Q&A（`q-a`） | 使用提问；采纳答案设为 Answer |
+| 🙌 Show and tell（`show-and-tell`） | 用 skinsuite 做的东西晒一晒 |
+| 🗳 Polls（`polls`） | 投票（用不上可留） |
