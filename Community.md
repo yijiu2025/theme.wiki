@@ -48,3 +48,18 @@
 | 💡 Q&A | 使用提问；采纳答案设为 Answer |
 | 🎨 想法 | 功能提案；达成共识转 issue |
 | 🚀 展示 | 用 skinsuite 做的东西晒一晒 |
+
+### 维护者一次性设置（分类改名）
+
+GitHub 未开放分类的创建 API，分类名只能在网页改（Settings → Discussions，两分钟）。启用时的英文默认分类按下表改名：
+
+| 默认（英文） | 改成 | 说明 |
+| --- | --- | --- |
+| Announcements | 📣 公告 | |
+| General | 💬 一般 | |
+| Ideas | 🎨 想法 | |
+| Q&A | 💡 Q&A | 名字不变，加 emoji 即可 |
+| Show and tell | 🚀 展示 | |
+| Polls | 删除或留用 | 投票用不上可删 |
+
+改名后 [CONTRIBUTING.md](https://github.com/yijiu2025/theme/blob/main/CONTRIBUTING.md) 与本页的分类链接即生效。
